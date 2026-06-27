@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./Faq.css";
+import "./FAQ.css";
 
 function FAQ() {
   const [active, setActive] = useState(null);
