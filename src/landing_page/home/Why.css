@@ -1,0 +1,120 @@
+.why-section {
+  padding: 120px 0;
+  background: #f8f6f2;
+}
+
+.why-tag {
+  color: #d4a45d;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.why-title {
+  color: #0c2d62;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.why-title span {
+  color: #d4a45d;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.title-line {
+  width: 60px;
+  height: 2px;
+  background: #d4a45d;
+  margin: 20px auto;
+}
+
+.why-description {
+  max-width: 700px;
+  margin: auto;
+  color: #6c757d;
+  line-height: 1.8;
+}
+
+/* Cards */
+
+.advantage-card {
+  background: #ffffff;
+  border: 1px solid #e8d7b8;
+  border-radius: 20px;
+  padding: 35px;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.advantage-card:hover {
+  transform: translateY(-8px);
+  border-color: #d4a45d;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.icon-box {
+  width: 60px;
+  height: 60px;
+  background: #0c2d62;
+  color: #d4a45d;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.card-badge {
+  background: #f7f1e7;
+  border: 1px solid #d4a45d;
+
+  color: #0c2d62;
+
+  padding: 6px 14px;
+  border-radius: 30px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.advantage-card h4 {
+  color: #0c2d62;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.advantage-card p {
+  color: #6c757d;
+  line-height: 1.8;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .why-title {
+    font-size: 34px;
+  }
+
+  .advantage-card {
+    padding: 25px;
+  }
+
+  .advantage-card h4 {
+    font-size: 22px;
+  }
+}

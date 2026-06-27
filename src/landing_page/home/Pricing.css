@@ -1,0 +1,612 @@
+/*==================================================
+PRICING SECTION
+==================================================*/
+
+.pricing-section{
+padding:120px 0;
+background:var(--background);
+}
+
+.pricing-heading{
+max-width:760px;
+margin:0 auto 70px;
+text-align:center;
+}
+
+.pricing-tag{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+margin-bottom:18px;
+font-size:13px;
+font-weight:600;
+letter-spacing:3px;
+text-transform:uppercase;
+color:var(--secondary);
+}
+
+.pricing-tag span{
+width:60px;
+height:2px;
+background:var(--secondary);
+}
+
+.pricing-heading h2{
+font-size:52px;
+font-weight:700;
+color:var(--primary);
+margin-bottom:0;
+}
+
+.pricing-heading h2 span{
+font-style:italic;
+font-weight:500;
+color:var(--secondary);
+}
+
+.title-line{
+width:60px;
+height:2px;
+background:var(--secondary);
+margin:22px auto;
+}
+
+.pricing-heading p{
+max-width:700px;
+margin:auto;
+font-size:16px;
+line-height:1.8;
+color:var(--text);
+}
+
+/*==================================================
+PRICING CARD
+==================================================*/
+
+.pricing-card{
+position:relative;
+background:#fff;
+border:1px solid var(--border);
+border-radius:22px;
+padding:28px 28px 16px;
+max-width:285px;
+min-height:390px;
+margin:auto;
+overflow:hidden;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.35s;
+}
+
+.pricing-card:hover{
+transform:translateY(-8px);
+border-color:var(--secondary);
+box-shadow:0 22px 45px rgba(0,0,0,.12);
+}
+
+.popular{
+border:2px solid var(--secondary);
+}
+
+/*==================================================
+POPULAR RIBBON
+==================================================*/
+
+.popular-ribbon{
+position:absolute;
+top:18px;
+right:-46px;
+width:150px;
+padding:7px 0;
+background:var(--primary);
+color:#fff;
+font-size:11px;
+font-weight:600;
+letter-spacing:2px;
+text-align:center;
+transform:rotate(45deg);
+}
+
+/*==================================================
+ICON
+==================================================*/
+
+.card-icon{
+position:absolute;
+top:-26px;
+left:50%;
+transform:translateX(-50%);
+width:60px;
+height:60px;
+border-radius:50%;
+background:var(--primary);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+color:var(--secondary);
+box-shadow:0 10px 25px rgba(12,45,98,.18);
+}
+
+/*==================================================
+CARD HEADER
+==================================================*/
+
+.card-header{
+margin-top:18px;
+text-align:center;
+}
+
+.card-header h6{
+font-size:11px;
+font-weight:600;
+letter-spacing:2px;
+text-transform:uppercase;
+color:var(--secondary);
+margin-bottom:8px;
+}
+
+.card-header h3{
+font-size:34px;
+font-weight:700;
+color:var(--primary);
+margin-bottom:12px;
+}
+
+.divider{
+height:1px;
+background:#ece5df;
+margin:16px 0;
+}
+
+/*==================================================
+PRICE BOX
+==================================================*/
+
+.price-box{
+text-align:center;
+}
+
+.price-box h6{
+font-size:11px;
+font-weight:600;
+letter-spacing:2px;
+text-transform:uppercase;
+color:#777;
+margin-bottom:6px;
+}
+
+.price-box h4{
+font-size:30px;
+font-weight:700;
+color:var(--secondary);
+}
+/*==================================================
+FEATURE LIST
+==================================================*/
+
+.feature-list{
+list-style:none;
+padding:0;
+margin:18px 0 0;
+}
+
+.feature-list li{
+display:flex;
+align-items:center;
+gap:10px;
+padding:10px 0;
+font-size:14px;
+color:var(--text);
+border-bottom:1px solid #f2ede8;
+transition:.3s;
+}
+
+.feature-list li:last-child{
+border-bottom:none;
+}
+
+.feature-list li:hover{
+padding-left:6px;
+color:var(--primary);
+}
+
+.feature-list svg{
+width:16px;
+font-size:15px;
+color:var(--secondary);
+flex-shrink:0;
+}
+
+/*==================================================
+STATUS BADGE
+==================================================*/
+
+.status{
+margin-top:18px;
+height:40px;
+border-radius:40px;
+background:#F7F1E7;
+border:1px solid var(--secondary);
+display:flex;
+justify-content:center;
+align-items:center;
+gap:8px;
+font-size:13px;
+font-weight:600;
+color:var(--primary);
+transition:.3s;
+}
+
+.status:hover{
+background:var(--secondary);
+color:#fff;
+}
+
+.status:hover svg{
+color:#fff;
+}
+
+.status svg{
+font-size:14px;
+color:var(--secondary);
+transition:.3s;
+}
+
+/*==================================================
+BUTTON
+==================================================*/
+
+.enquire-btn{
+margin-top:22px;
+width:100%;
+height:48px;
+border:none;
+border-radius:12px;
+background:var(--primary);
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+font-size:14px;
+font-weight:600;
+cursor:pointer;
+transition:.35s;
+box-shadow:0 10px 25px rgba(12,45,98,.18);
+}
+
+.enquire-btn:hover{
+background:var(--secondary);
+transform:translateY(-3px);
+box-shadow:0 18px 35px rgba(212,164,93,.35);
+}
+
+.enquire-btn svg{
+transition:.35s;
+}
+
+.enquire-btn:hover svg{
+transform:translateX(6px);
+}
+
+/*==================================================
+CARD HOVER EFFECTS
+==================================================*/
+
+.pricing-card:hover .card-icon{
+transform:translateX(-50%) rotate(8deg);
+background:var(--secondary);
+color:#fff;
+}
+
+.pricing-card:hover .card-header h3{
+color:var(--secondary);
+}
+
+.pricing-card:hover .price-box h4{
+color:var(--primary);
+}
+
+.pricing-card:hover .divider{
+background:var(--secondary);
+}
+
+/*==================================================
+CARD ANIMATION
+==================================================*/
+
+.pricing-card{
+animation:fadeUp .7s ease both;
+}
+
+.pricing-card:nth-child(2){
+animation-delay:.15s;
+}
+
+.pricing-card:nth-child(3){
+animation-delay:.3s;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(45px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+/*==================================================
+PRICING FOOTER
+==================================================*/
+
+.pricing-footer{
+margin-top:70px;
+padding:28px 35px;
+background:#fff;
+border:1px solid var(--border);
+border-radius:22px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 12px 30px rgba(0,0,0,.06);
+}
+
+.footer-item{
+display:flex;
+align-items:center;
+gap:18px;
+flex:1;
+}
+
+.footer-item svg{
+width:58px;
+height:58px;
+padding:16px;
+border-radius:50%;
+background:var(--primary);
+color:var(--secondary);
+transition:.35s;
+}
+
+.footer-item:hover svg{
+background:var(--secondary);
+color:#fff;
+transform:rotate(8deg);
+}
+
+.footer-item h4{
+font-size:28px;
+font-weight:700;
+color:var(--primary);
+margin:0;
+}
+
+.footer-item p{
+margin-top:4px;
+font-size:15px;
+line-height:1.7;
+color:var(--text);
+}
+
+.footer-divider{
+width:1px;
+height:60px;
+background:var(--border);
+margin:0 30px;
+}
+
+/*==================================================
+TABLET
+==================================================*/
+
+@media(max-width:1200px){
+
+.pricing-heading h2{
+font-size:46px;
+}
+
+.pricing-card{
+max-width:300px;
+}
+
+}
+
+/*==================================================
+MEDIUM DEVICES
+==================================================*/
+
+@media(max-width:991px){
+
+.pricing-section{
+padding:90px 0;
+}
+
+.pricing-heading{
+margin-bottom:55px;
+}
+
+.pricing-heading h2{
+font-size:40px;
+}
+
+.pricing-heading p{
+font-size:15px;
+}
+
+.pricing-card{
+max-width:320px;
+margin:20px auto;
+}
+
+.pricing-footer{
+flex-direction:column;
+gap:30px;
+padding:30px;
+text-align:center;
+}
+
+.footer-divider{
+width:100%;
+height:1px;
+margin:0;
+}
+
+.footer-item{
+justify-content:center;
+}
+
+}
+
+/*==================================================
+TABLETS
+==================================================*/
+
+@media(max-width:768px){
+
+.pricing-section{
+padding:80px 0;
+}
+
+.pricing-heading h2{
+font-size:34px;
+}
+
+.pricing-tag{
+font-size:12px;
+letter-spacing:2px;
+}
+
+.pricing-heading p{
+font-size:15px;
+}
+
+.pricing-card{
+max-width:300px;
+padding:38px 20px 20px;
+}
+
+.card-header h3{
+font-size:30px;
+}
+
+.price-box h4{
+font-size:28px;
+}
+
+.feature-list li{
+font-size:13px;
+}
+
+.footer-item{
+flex-direction:column;
+text-align:center;
+}
+
+.footer-item svg{
+margin-bottom:10px;
+}
+
+.footer-item h4{
+font-size:24px;
+}
+
+.footer-item p{
+font-size:14px;
+}
+
+}
+
+/*==================================================
+MOBILE
+==================================================*/
+
+@media(max-width:576px){
+
+.pricing-section{
+padding:70px 0;
+}
+
+.pricing-heading h2{
+font-size:30px;
+}
+
+.pricing-heading p{
+font-size:14px;
+}
+
+.pricing-tag{
+font-size:11px;
+}
+
+.pricing-tag span{
+width:45px;
+}
+
+.title-line{
+width:50px;
+}
+
+.pricing-card{
+max-width:100%;
+padding:35px 18px 20px;
+border-radius:18px;
+}
+
+.card-icon{
+width:54px;
+height:54px;
+font-size:22px;
+top:-22px;
+}
+
+.card-header h3{
+font-size:28px;
+}
+
+.price-box h4{
+font-size:26px;
+}
+
+.feature-list li{
+font-size:13px;
+padding:8px 0;
+}
+
+.status{
+height:36px;
+font-size:12px;
+}
+
+.enquire-btn{
+height:44px;
+font-size:13px;
+}
+
+.pricing-footer{
+padding:22px;
+}
+
+.footer-item h4{
+font-size:22px;
+}
+
+.footer-item p{
+font-size:13px;
+}
+
+}
+
+/*==================================================
+SMOOTH TRANSITIONS
+==================================================*/
+
+.pricing-card,
+.card-icon,
+.enquire-btn,
+.status,
+.footer-item svg{
+transition:all .35s ease;
+}

@@ -1,0 +1,94 @@
+.mobile-footer{
+
+    display:none;
+
+}
+
+@media(max-width:768px){
+
+.mobile-footer{
+
+    position:fixed;
+
+    left:0;
+
+    bottom:0;
+
+    width:100%;
+
+    background:#fff;
+
+    padding:10px;
+
+    display:flex;
+
+    gap:10px;
+
+    z-index:99999;
+
+    box-shadow:0 -5px 20px rgba(0,0,0,.15);
+}
+
+.mobile-footer a,
+.mobile-footer button{
+
+    flex:1;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    font-size:15px;
+}
+
+.mobile-call{
+
+    background:#fff;
+
+    color:#55286f;
+
+    border:2px solid #55286f !important;
+}
+
+.mobile-whatsapp{
+
+    background:#25D366;
+
+    color:#fff;
+}
+
+.mobile-enquiry{
+
+    background:#d4a53f;
+
+    color:#111;
+
+    cursor:pointer;
+}
+
+.mobile-footer svg{
+
+    font-size:18px;
+}
+
+body{
+
+    padding-bottom:80px;
+
+}
+
+}

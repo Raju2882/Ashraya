@@ -1,0 +1,154 @@
+.footer-section {
+  background: #06214a;
+  color: #ffffff;
+  padding: 80px 0 30px;
+}
+
+.footer-section .container {
+  max-width: 1300px;
+}
+
+.footer-section .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-logo h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 0;
+  color: #ffffff;
+}
+
+.footer-logo span {
+  display: block;
+  color: #c9a86a;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.footer-text {
+  margin-top: 20px;
+  line-height: 1.8;
+  color: #d6dce6;
+  font-size: 15px;
+}
+
+.footer-section h5 {
+  color: #c9a86a;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 12px;
+  color: #d6dce6;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-section ul li:hover {
+  color: #c9a86a;
+  padding-left: 5px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.social-icons a {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #c9a86a;
+  border-color: #c9a86a;
+}
+
+.contact-item {
+  margin-bottom: 18px;
+}
+
+.contact-item strong {
+  color: #c9a86a;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-item p {
+  margin: 0;
+  color: #d6dce6;
+  line-height: 1.6;
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin: 50px 0 25px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #c4cdd8;
+}
+
+.top-btn {
+  background: #f4f1e8;
+  color: #06214a;
+  border: none;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.top-btn:hover {
+  background: #c9a86a;
+  color: #ffffff;
+}
+
+@media (max-width: 991px) {
+  .footer-section {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-section .col-lg,
+  .footer-section .col-lg-4 {
+    margin-bottom: 30px;
+  }
+}
